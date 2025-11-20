@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luz Ai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-black text-white transition-colors duration-500">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 border-b border-gray-800 bg-black transition-colors duration-500">
+      <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html">
+          <button class="font-bold text-lg text-red-600 hover:text-red-700 transition-colors">
+            ← Voltar
+          </button>
+        </a>
+        <h1 class="font-bold text-lg text-red-600">Treino com Foco</h1>
+        <button
+          id="temaToggle"
+          class="p-2 rounded-lg hover:bg-gray-800 transition-colors"
+          title="Alternar tema"
+        >
+          ☀️
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-24 pb-16 px-6 transition-colors duration-500">
+      <div class="max-w-2xl mx-auto">
+        <div class="mb-8">
+          <h2 class="text-3xl font-bold mb-2">Crie seu Plano Personalizado</h2>
+          <p class="text-gray-400">Preencha as informações abaixo para gerar seu plano de treino</p>
+        </div>
+
+        <form class="space-y-8">
+          <!-- Informações Pessoais -->
+          <fieldset class="border border-gray-800 rounded-lg p-6 transition-colors duration-500">
+            <legend class="text-xl font-bold mb-6">Informações Pessoais</legend>
+            <div class="space-y-4 mb-4">
+              <div>
+                <label class="block text-sm font-medium mb-2">Nome *</label>
+                <input type="text" name="nome" placeholder="Seu nome completo"
+                  class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500"/>
+              </div>
+              <div class="grid grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-sm font-medium mb-2">Idade *</label>
+                  <input type="number" name="idade" min="13" max="120" placeholder="Ex: 25"
+                    class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500"/>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2">Altura (cm) *</label>
+                  <input type="number" name="altura" min="100" max="250" placeholder="Ex: 175"
+                    class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500"/>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2">Peso (kg) *</label>
+                  <input type="number" name="peso" min="30" max="300" step="0.1" placeholder="Ex: 75"
+                    class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500"/>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Informações de Treino -->
+          <fieldset class="border border-gray-800 rounded-lg p-6 transition-colors duration-500">
+            <legend class="text-xl font-bold mb-6">Informações de Treino</legend>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium mb-2">Nível de Treino *</label>
+                <select name="nivelTreino"
+                  class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500">
+                  <option value="">Selecione um nível</option>
+                  <option value="iniciante">Iniciante (0-6 meses)</option>
+                  <option value="intermediario">Intermediário (6-24 meses)</option>
+                  <option value="avancado">Avançado (2+ anos)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-3">Local de Treino *</label>
+                <div class="flex gap-6">
+                  <div class="flex items-center">
+                    <input type="radio" id="casa" name="localTreino" value="casa" class="w-4 h-4 text-red-600 cursor-pointer"/>
+                    <label for="casa" class="ml-2 cursor-pointer">Casa</label>
+                  </div>
+                  <div class="flex items-center">
+                    <input type="radio" id="academia" name="localTreino" value="academia" class="w-4 h-4 text-red-600 cursor-pointer"/>
+                    <label for="academia" class="ml-2 cursor-pointer">Academia</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Informações de Saúde -->
+          <fieldset class="border border-gray-800 rounded-lg p-6 transition-colors duration-500">
+            <legend class="text-xl font-bold mb-6">Informações de Saúde</legend>
+            <div class="space-y-4">
+              <div class="flex items-center">
+                <input type="checkbox" id="temLesao" name="temLesao" class="w-4 h-4 text-red-600 cursor-pointer rounded"/>
+                <label for="temLesao" class="ml-2 cursor-pointer">Possuo alguma lesão</label>
+              </div>
+              <div class="ml-6">
+                <textarea name="descricaoLesao" placeholder="Descreva sua lesão (Ex: Joelho, coluna, ombro...)" rows="3"
+                  class="w-full px-4 py-2 rounded-lg border border-gray-600 bg-gray-900 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 transition-colors duration-500"></textarea>
+              </div>
+              <div>
+                <label class="block text-sm font-medium mb-3">Você fuma? *</label>
+                <div class="flex gap-6">
+                  <div class="flex items-center">
+                    <input type="radio" id="fumaNao" name="fuma" value="não" class="w-4 h-4 text-red-600 cursor-pointer"/>
+                    <label for="fumaNao" class="ml-2 cursor-pointer">Não</label>
+                  </div>
+                  <div class="flex items-center">
+                    <input type="radio" id="fumaSim" name="fuma" value="sim" class="w-4 h-4 text-red-600 cursor-pointer"/>
+                    <label for="fumaSim" class="ml-2 cursor-pointer">Sim</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Botão -->
+          <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg transition-colors duration-200 cursor-pointer">
+            Gerar PDF
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <script>
+      // Configuração do servidor
+      const API_URL = 'http://192.168.1.6:5000';
+      
+      const botao = document.getElementById('temaToggle');
+      const body = document.body;
+      const nav = document.querySelector('nav');
+      const fieldsets = document.querySelectorAll('fieldset');
+      const inputs = document.querySelectorAll('input, select, textarea');
+      const form = document.querySelector('form');
+
+      function aplicarTema(tema) {
+        const temaClaro = tema === 'claro';
+        body.classList.toggle('tema-claro', temaClaro);
+        nav.classList.toggle('nav-claro', temaClaro);
+        fieldsets.forEach(f => f.classList.toggle('fieldset-claro', temaClaro));
+        inputs.forEach(i => i.classList.toggle('input-claro', temaClaro));
+        botao.textContent = temaClaro ? '🌙' : '☀️';
+      }
+
+      // Alternar tema e salvar no localStorage
+      botao.addEventListener('click', () => {
+        const temaAtual = body.classList.contains('tema-claro') ? 'escuro' : 'claro';
+        aplicarTema(temaAtual);
+        localStorage.setItem('tema', temaAtual);
+      });
+
+      // Aplicar tema salvo ao carregar
+      window.addEventListener('DOMContentLoaded', () => {
+        const temaSalvo = localStorage.getItem('tema') || 'escuro';
+        aplicarTema(temaSalvo);
+      });
+
+      // Manipular o envio do formulário
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        // Coletar dados do formulário
+        const formData = {
+          nome: form.nome.value,
+          idade: parseInt(form.idade.value),
+          altura: parseFloat(form.altura.value) / 100, // Converter cm para metros
+          peso: parseFloat(form.peso.value),
+          nivel: form.nivelTreino.value,
+          local: form.localTreino.value,
+          fuma: form.fuma.value,
+          lesao: form.temLesao.checked ? 'sim' : 'não',
+          lesoes: form.descricaoLesao.value.split(',').map(l => l.trim()).filter(l => l),
+        };
+
+        try {
+          // Primeiro, gera o treino
+          const responseTreino = await fetch(`${API_URL}/gerar-treino`, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(formData)
+          });
+
+          if (!responseTreino.ok) {
+            throw new Error('Erro ao gerar treino');
+          }
+
+          const treino = await responseTreino.json();
+
+          // Em seguida, gera o PDF
+          const responsePdf = await fetch(`${API_URL}/gerar-pdf`, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(formData)
+          });
+
+          if (!responsePdf.ok) {
+            throw new Error('Erro ao gerar PDF');
+          }
+
+          const pdfResult = await responsePdf.json();
+          
+          if (pdfResult.success) {
+            // Se o PDF foi gerado com sucesso, inicia o download
+            window.location.href = `${API_URL}/download-pdf/${pdfResult.arquivo}`;
+          } else {
+            throw new Error(pdfResult.message);
+          }
+        } catch (error) {
+          console.error('Erro:', error);
+          alert('Erro ao gerar o treino ou PDF. Certifique-se que o servidor está rodando.');
+        }
+      });
+    </script>
+
+    <style>
+      /* Tema claro com degradê */
+      .tema-claro {
+        background: linear-gradient(135deg, #c2f0ff, #fef6e4) !important;
+        color: #1a1a1a !important;
+      }
+
+      .nav-claro {
+        background: rgba(255, 255, 255, 0.85) !important;
+        border-color: #ccc !important;
+        backdrop-filter: blur(8px);
+      }
+
+      .fieldset-claro {
+        background-color: #ffffffb0 !important;
+        border-color: #ccc !important;
+        color: #1a1a1a !important;
+      }
+
+      .input-claro {
+        background-color: #fff5e1 !important;
+        color: #1a1a1a !important;
+        border-color: #ffd6a5 !important;
+      }
+
+      .input-claro::placeholder {
+        color: #666 !important;
+      }
+    </style>
+  </body>
+</html>

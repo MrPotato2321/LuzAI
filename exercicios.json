@@ -1,0 +1,307 @@
+{
+  "peito": {
+    "perda de peso": [
+      "Flexão de braço",
+      "Flexão inclinada",
+      "Flexão declinada",
+      "Flexão com batida de mão",
+      "Flexão diamante",
+      "Flexão com joelho",
+      "Crossover no cabo",
+      "Crucifixo com elástico",
+      "Flexão explosiva",
+      "Prancha com batida no ombro"
+    ],
+    "hipertrofia": [
+      "Supino reto com barra",
+      "Supino inclinado com halteres",
+      "Crucifixo reto",
+      "Crossover no cabo",
+      "Supino declinado",
+      "Supino com pegada fechada",
+      "Flexão diamante",
+      "Flexão declinada",
+      "Flexão com sobrecarga",
+      "Flexão isométrica"
+    ],
+    "mobilidade": [
+      "Abertura de peito no chão",
+      "Alongamento de ombro",
+      "Alongamento de peitoral na parede",
+      "Prancha estática",
+      "Rotação de ombro com elástico",
+      "Alongamento de braços cruzados",
+      "Alongamento com toalha",
+      "Flexão parcial",
+      "Mobilidade torácica em quatro apoios",
+      "Prancha com rotação"
+    ],
+    "casa": [
+      "Flexão de braço",
+      "Flexão inclinada",
+      "Flexão diamante",
+      "Flexão declinada",
+      "Crucifixo com elástico",
+      "Flexão com batida de mão",
+      "Flexão com joelho",
+      "Flexão isométrica",
+      "Prancha com batida no ombro",
+      "Abertura de peito no chão"
+    ]
+  },
+
+  "costas": {
+    "perda de peso": [
+      "Superman",
+      "Prancha com remada",
+      "Remada com elástico",
+      "Remada invertida",
+      "Barra fixa assistida",
+      "Mountain climber",
+      "Puxada com elástico",
+      "Alongamento de costas",
+      "Bird dog",
+      "Remada unilateral leve"
+    ],
+    "hipertrofia": [
+      "Remada curvada com barra",
+      "Remada unilateral com halter",
+      "Puxada na frente",
+      "Deadlift (levantamento terra)",
+      "Remada baixa",
+      "Puxada com pegada aberta",
+      "Remada com elástico pesado",
+      "Barra fixa",
+      "Remada cavalinho",
+      "Remada invertida com peso"
+    ],
+    "mobilidade": [
+      "Alongamento de costas em pé",
+      "Alongamento do gato e camelo",
+      "Alongamento torácico",
+      "Alongamento de ombro e costas",
+      "Alongamento sentado com flexão",
+      "Alongamento de superman",
+      "Alongamento com bastão",
+      "Alongamento de escápula",
+      "Bird dog",
+      "Alongamento de coluna"
+    ],
+    "casa": [
+      "Superman",
+      "Prancha com remada",
+      "Remada com elástico",
+      "Remada invertida",
+      "Alongamento de costas",
+      "Bird dog",
+      "Puxada com elástico",
+      "Alongamento torácico",
+      "Remada unilateral leve",
+      "Gato e camelo"
+    ]
+  },
+
+  "pernas": {
+    "perda de peso": [
+      "Agachamento livre",
+      "Agachamento com salto",
+      "Passada (avanço)",
+      "Agachamento sumô",
+      "Step-up (subir degrau)",
+      "Corrida estacionária",
+      "Pular corda",
+      "Mountain climber",
+      "Agachamento com peso corporal",
+      "Agachamento isométrico"
+    ],
+    "hipertrofia": [
+      "Agachamento com barra",
+      "Leg press",
+      "Cadeira extensora",
+      "Cadeira flexora",
+      "Stiff com halteres",
+      "Passada com peso",
+      "Agachamento sumô com halteres",
+      "Agachamento búlgaro",
+      "Step-up alto com peso",
+      "Ponte de glúteo com carga"
+    ],
+    "mobilidade": [
+      "Alongamento de posterior",
+      "Alongamento de quadríceps",
+      "Alongamento de tornozelo",
+      "Alongamento de adutores",
+      "Agachamento profundo sem peso",
+      "Mobilidade de quadril",
+      "Alongamento de panturrilha",
+      "Alongamento sentado",
+      "Mobilidade de joelho",
+      "Alongamento dinâmico de perna"
+    ],
+    "casa": [
+      "Agachamento livre",
+      "Agachamento com salto",
+      "Passada (avanço)",
+      "Agachamento sumô",
+      "Step-up (subir degrau)",
+      "Ponte de glúteo",
+      "Agachamento búlgaro",
+      "Stiff com halteres",
+      "Agachamento isométrico",
+      "Alongamento de posterior"
+    ]
+  },
+
+  "ombro": {
+    "perda de peso": [
+      "Prancha com ombro-toque",
+      "Flexão em pike",
+      "Elevação lateral leve",
+      "Elevação frontal leve",
+      "Desenvolvimento sem carga",
+      "Prancha com rotação",
+      "Elevação lateral com elástico",
+      "Remada alta leve",
+      "Handstand hold",
+      "Prancha dinâmica"
+    ],
+    "hipertrofia": [
+      "Desenvolvimento com halteres",
+      "Desenvolvimento com barra",
+      "Elevação lateral",
+      "Elevação frontal",
+      "Arnold press",
+      "Remada alta",
+      "Elevação lateral inclinada",
+      "Desenvolvimento militar",
+      "Face pull",
+      "Handstand push-up"
+    ],
+    "mobilidade": [
+      "Rotação de ombro com elástico",
+      "Alongamento de ombro na parede",
+      "Mobilidade com bastão",
+      "Alongamento cruzado de braço",
+      "Alongamento posterior de ombro",
+      "Mobilidade torácica",
+      "Alongamento em porta",
+      "Alongamento com toalha",
+      "Mobilidade com elástico leve",
+      "Alongamento de trapézio"
+    ],
+    "casa": [
+      "Prancha com ombro-toque",
+      "Flexão em pike",
+      "Elevação lateral com elástico",
+      "Elevação frontal com elástico",
+      "Desenvolvimento com garrafas",
+      "Prancha com rotação",
+      "Arnold press leve",
+      "Remada alta leve",
+      "Handstand hold",
+      "Mobilidade com bastão"
+    ]
+  },
+
+  "bíceps": {
+    "perda de peso": [
+      "Flexão com pegada fechada",
+      "Rosca com elástico leve",
+      "Rosca alternada leve",
+      "Prancha com toque nos ombros",
+      "Rosca isométrica",
+      "Rosca direta leve",
+      "Circuito de braço leve",
+      "Flexão diamante",
+      "Rosca martelo leve",
+      "Shadow boxing"
+    ],
+    "hipertrofia": [
+      "Rosca direta com barra",
+      "Rosca alternada com halteres",
+      "Rosca martelo",
+      "Rosca concentrada",
+      "Rosca Scott",
+      "Rosca 21",
+      "Rosca inversa",
+      "Rosca com elástico pesado",
+      "Flexão diamante",
+      "Rosca inclinada"
+    ],
+    "mobilidade": [
+      "Alongamento de bíceps na parede",
+      "Alongamento de antebraço",
+      "Alongamento dinâmico de braço",
+      "Alongamento de punho",
+      "Alongamento com bastão",
+      "Alongamento com elástico leve",
+      "Alongamento cruzado",
+      "Alongamento de bíceps sentado",
+      "Alongamento de antebraço inverso",
+      "Mobilidade de punho"
+    ],
+    "casa": [
+      "Flexão diamante",
+      "Rosca com elástico",
+      "Rosca alternada com garrafas",
+      "Rosca martelo com garrafas",
+      "Rosca isométrica",
+      "Rosca direta com elástico",
+      "Prancha com toque nos ombros",
+      "Rosca inversa leve",
+      "Alongamento de bíceps na parede",
+      "Shadow boxing"
+    ]
+  },
+
+  "tríceps": {
+    "perda de peso": [
+      "Mergulho no banco",
+      "Flexão diamante",
+      "Tríceps coice leve",
+      "Flexão com pegada fechada",
+      "Flexão isométrica",
+      "Tríceps com elástico leve",
+      "Tríceps testa leve",
+      "Prancha com apoio estreito",
+      "Circuito de braço leve",
+      "Tríceps com garrafas"
+    ],
+    "hipertrofia": [
+      "Tríceps pulley",
+      "Tríceps testa com barra",
+      "Mergulho entre bancos",
+      "Tríceps coice com halteres",
+      "Flexão diamante",
+      "Tríceps francês",
+      "Flexão com pegada fechada",
+      "Tríceps no cabo alto",
+      "Tríceps unilateral",
+      "Tríceps com corda"
+    ],
+    "mobilidade": [
+      "Alongamento de tríceps acima da cabeça",
+      "Alongamento de ombro",
+      "Alongamento cruzado de braço",
+      "Alongamento de braço com toalha",
+      "Alongamento de tríceps na parede",
+      "Alongamento de antebraço",
+      "Mobilidade de ombro",
+      "Alongamento posterior de braço",
+      "Alongamento com bastão",
+      "Alongamento de tríceps com elástico"
+    ],
+    "casa": [
+      "Mergulho no banco",
+      "Flexão diamante",
+      "Tríceps coice com garrafas",
+      "Flexão com pegada fechada",
+      "Tríceps com elástico",
+      "Tríceps testa com garrafa",
+      "Tríceps francês leve",
+      "Prancha com apoio estreito",
+      "Alongamento de tríceps acima da cabeça",
+      "Circuito de braço leve"
+    ]
+  }
+}

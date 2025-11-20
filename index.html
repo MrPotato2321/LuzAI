@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luz IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Tema claro */
+      .tema-claro {
+        background: linear-gradient(135deg, #c2f0ff, #fef6e4) !important;
+        color: #1a1a1a !important;
+      }
+
+      .nav-claro {
+        background: rgba(255, 255, 255, 0.85) !important;
+        border-color: #ccc !important;
+        backdrop-filter: blur(8px);
+      }
+
+      .tema-claro a,
+      .tema-claro h1,
+      .tema-claro h2,
+      .tema-claro p {
+        color: #1a1a1a !important;
+      }
+
+      .tema-claro button {
+        background-color: #fff5e1 !important;
+        color: #1a1a1a !important;
+        border: 1px solid #ffd6a5 !important;
+      }
+
+      .tema-claro button:hover {
+        background-color: #ffe8b8 !important;
+      }
+
+      .tema-claro input,
+      .tema-claro textarea,
+      .tema-claro select {
+        background-color: #ffffffcc !important;
+        color: #1a1a1a !important;
+        border-color: #bbb !important;
+      }
+    </style>
+  </head>
+  <body class="bg-black text-white">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 border-b border-gray-800 bg-black">
+      <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+        <h1 class="font-bold text-lg text-red-600">Treino com Foco</h1>
+        <button
+          id="temaToggle"
+          class="p-2 rounded-lg hover:bg-gray-800 transition-colors"
+          title="Alternar tema"
+        >
+          ☀️
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <main class="h-screen flex items-center justify-center pt-20">
+      <div class="text-center px-6">
+        <h1 class="text-7xl md:text-8xl font-bold mb-6 leading-tight">
+          Treino com Foco
+        </h1>
+        <p class="text-2xl md:text-3xl text-gray-400 mb-12 font-medium">
+          Nós cuidamos da sua planilha
+        </p>
+        <a
+          href="treino.html"
+          class="bg-red-600 hover:bg-red-700 active:bg-red-800 text-white font-bold px-8 md:px-12 py-4 rounded-lg text-lg md:text-xl transition-all duration-200 hover:scale-105 active:scale-95 inline-block"
+        >
+          Criar Treino
+        </a>
+      </div>
+    </main>
+
+    <script>
+      const botao = document.getElementById("temaToggle");
+      const body = document.body;
+      const nav = document.querySelector("nav");
+
+      function aplicarTema(tema) {
+        if (tema === "claro") {
+          body.classList.add("tema-claro");
+          nav.classList.add("nav-claro");
+          botao.textContent = "🌙";
+        } else {
+          body.classList.remove("tema-claro");
+          nav.classList.remove("nav-claro");
+          botao.textContent = "☀️";
+        }
+      }
+
+      const temaSalvo = localStorage.getItem("tema");
+      aplicarTema(temaSalvo);
+
+      botao.addEventListener("click", () => {
+        const novoTema = body.classList.contains("tema-claro")
+          ? "escuro"
+          : "claro";
+        localStorage.setItem("tema", novoTema);
+        aplicarTema(novoTema);
+      });
+    </script>
+  </body>
+</html>
